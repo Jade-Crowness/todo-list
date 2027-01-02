@@ -2,11 +2,13 @@ export const ongoingProjectStatus = (() => {
 
     const ongoingProjectData = false;
 
-    const noProject = function(){
+    const getProject = function(){
         const content = document.querySelector("#content");
-        content.textContent = "Currently there is no project!";
+        if(ongoingProjectData === false){
+            content.textContent = "Currently there is no ongoing project!";
+        }
     }
 
-    return {ongoingProjectData, noProject}
+    return {ongoingProjectData, getProject}
 
 })();
