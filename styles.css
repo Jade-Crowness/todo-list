@@ -25,6 +25,11 @@ button:hover {
     cursor: pointer;
 }
 
+.current-project-page {
+    background-color: white;
+    color: black;
+}
+
 /* SIDENAVIGATION */
 
 #sidenav {
